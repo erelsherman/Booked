@@ -19,6 +19,8 @@
 | `SOCIAL_AND_PREMIUM.md` | Social loops and how Premium fits |
 | `SOCIAL_ADDITIONS.md` | Seven additions to the friends circle, with reasoning and flows |
 | `CROWD.md` | "Readers like you": people and books from the crowd |
+| `HABIT_LOOPS.md` | The habit loops that bring readers back |
+| `PROTOTYPE_PLAN.md` | Plan for the web prototype |
 | `DEPLOY.md` | Hosting the app and capping cost |
 
 ## Code
