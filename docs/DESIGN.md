@@ -91,7 +91,7 @@ What was wrong, in order of importance:
 - **Home answers "what should I do now?"; the Feed answers "what did everyone do?"** (`SPEC.md` §3.6). Home is a short, ranked edit with one action per card and an end; the Feed is the full log.
 - **After the scan you land on Home, with the Reader Identity as a drawer.** Closing it or finishing the cards lands on Home.
 - **Build your circle:** the card on Home reads "Get recommendations from people you trust", shown as a book with a "Jane liked it" badge and "We think you would too.". Invites: phone contacts first, then email contacts, a link, a QR code, and people already on Booked. Target is five friends (milestones at 1, 3, 5).
-- **Friends on Home:** "Your next read" (orange card, "Donna loved it", or "Donna and 2 friends have it") and a few activity moments.
+- **Friends on Home:** "Your next read" (light blue card, "Donna loved it", or "Donna and 2 friends have it") and a few activity moments.
 - **Seven additions** (reasoning and flows in `SOCIAL_ADDITIONS.md` and the canvas): reading status and rating; a "Now reading" row; friends on the book page; "Ask your circle"; closing the loop for the person who recommends; a Reading Blend with one friend; a weekly digest and a shareable yearly recap.
 
 
@@ -99,7 +99,16 @@ What was wrong, in order of importance:
 
 Decided after comparing two options on the canvas (deep blue-teal vs light sky blue): **light sky blue**.
 
-- A soft sky gradient (#D3E7FA to #F7FAFE), deep blue text (#12304F), white chips with a light blue border, and small orange and amber sparkles. Orange stays the only action color.
+- A soft sky gradient (#D3E7FA to #F7FAFE), deep blue text (#12304F), white chips with a light blue border. Blue is the only action color (see §10). The orange and amber sparkles are proposed to be dropped because they read as AI-made (open).
 - It is used in four places: the drawer right after the first scan, the six identity cards, the share card, and the Reader Identity card on Home.
 - The Home card is the full card (statement, chips, sparkles), not a thin strip. It sits below the "Build your circle" card.
 - Contrast: deep text 11:1, eyebrow 5.4:1, soft text 5.8:1, chip text 8.7:1.
+
+## 10. Building on Velato's look (6 Dec 2026)
+
+Booked now builds on Velato, the live app. Canvas with Velato's current screens and the proposed Booked look: https://claude.ai/artifact/7q7mRLEoo2UAp1kxV8N2cA (private).
+
+- **Decided: blue is the only action color.** Velato's violet (#752FE2) is pulled to a true blue (#2F48D4). Orange is retired as the action color. It was the action color until 6 Dec 2026 and is kept in the decision brief's history in case we revisit it. Reason: Velato's readers already know its blue and light blue, and orange next to them gave two brand colors competing.
+- **Light blue #D3E2F2** is Velato's own and nearly the same as the Reader Identity sky blue (#D3E7FA). It is used only for the Reader Identity.
+- **Proposed, to look less AI-made:** white ground instead of cream; the phone's system font (SF Pro on iPhone) for the interface, and Literata, a serif made for screen reading, only for book titles and the identity statement; standard iOS parts (tab bar, segmented control, 12 px rounded buttons); content split by hairlines instead of stacked cards; no sparkles, emoji, stock photos, shadows or uppercase labels; real covers carry the color.
+- **Open:** navigation (Home, Discover, Scan, Library, Circle recommended) and dropping the Reader Identity sparkles.

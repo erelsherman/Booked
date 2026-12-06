@@ -11,7 +11,7 @@ Booked is about people you trust. The crowd adds readers you have not met whose 
 
 ## Rules
 
-1. **Friends first.** On Home the friends' picks rank above the crowd. Crowd cards are blue and labeled "Readers like you", never orange.
+1. **Friends first.** On Home the friends' picks rank above the crowd. Crowd cards are labeled "A reader like you" and sit below friends' content; since orange was dropped (6 Dec 2026) friends and the crowd are told apart by label, names and position, not by color.
 2. **Zero friends: invite first, crowd below.** Order: stories band, Build your circle, Reader Identity, one crowd card.
 3. **Follow, then wait for follow back.** A followed reader joins the circle, and counts toward the five friends, only once they follow back. Until then the card says "Waiting for Greg", with Undo.
 4. **Match is a number plus evidence.** Percentage and one line of proof (books in common, one book you both loved). A match needs at least 8 books in common; under 8 scanned books, no people are shown.

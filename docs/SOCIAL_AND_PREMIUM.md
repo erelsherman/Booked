@@ -67,4 +67,4 @@ A wall can be scanned in principle; accuracy depends on spine resolution, not on
 
 ## 5. Colour decision
 
-Orange is the **action** colour (CTAs, scan button, active states); teal stays the **insight** colour (Reader Identity, "why this"). White text on bright orange fails contrast (≈2.6:1), so orange fills use ink text (≈6.9:1) and orange text on white uses a darker burnt orange (≈5.4:1). The orange is amber-leaning, not Strava's red-orange, to avoid looking like a copy.
+Update 6 Dec 2026: blue (Velato's, #2F48D4) is now the only **action** colour (CTAs, scan button, active states); orange is retired (see `DESIGN.md` §10). Previously: orange was the action colour and teal the insight colour.
