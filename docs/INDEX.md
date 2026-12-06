@@ -7,6 +7,8 @@
 | Design canvas ("Booked MVP Screens"): all screens, flows, plans, paywall map | https://claude.ai/artifact/SWpb3fcJKAqLq9ez2yfBhp |
 | Live app, runs on the viewer's own Claude account (social layer, photo reading) | https://claude.ai/artifact/L84fhVCYBu9QysTMiUmatu |
 | Demo app (sample data, no accounts) | https://claude.ai/artifact/FF8ZEUyeXbqw2zos9xzfq1 |
+| Booked Reference: all docs on one page | https://claude.ai/artifact/LLYRFVahRshuochytJP5af |
+| Decision brief: decisions and how they evolved | https://claude.ai/artifact/6PiaVfwFT4UMz3dDYnG2Jw |
 | Product plan and build prompt (doc) | https://claude.ai/artifact/U6TTeaVyoHWJCo9pAKpAmv |
 
 ## Documents in this repository (`docs/`)
