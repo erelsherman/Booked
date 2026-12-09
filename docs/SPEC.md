@@ -12,10 +12,12 @@ Status: planning. Nothing is built. This document is both the product spec and t
 
 The core user problem is **deciding what to read next**. It is *not* tracking books.
 
+The reader's journey (strategy, 9 Dec 2026): readers first **see themselves** in their books, then **grow** (deeper, wider or somewhere new), and **the book in their hand** keeps both going, while they read and when the next one is waiting. Trusted friends are the spark in every step. Digital and audio books are where we are heading, not built yet.
+
 The library is the **cold-start solution**: scanning a shelf makes taste onboarding nearly zero effort, and taste is the engine for recommendations and for finding people like you.
 
 ```
-Photo → ~100 books → instant taste graph → immediate recommendations
+Photo → ~100 books → suggested clusters, shaped by the reader → instant taste graph → immediate recommendations
       → "find people with my taste" → invite / follow → better recommendations
 ```
 
@@ -29,6 +31,7 @@ Think *Spotify Discover Weekly + Strava social graph, applied to books.*
 5. **Privacy by default.** A shelf reveals a lot about a person; the user controls exposure at the book / collection level.
 6. **Not a wine cellar.** No emphasis on physical location, loaning, or shelf management.
 7. **Home answers "what should I do now?" and the Feed answers "what did everyone do?".** See §3.6.
+8. **Shape, don't manage.** Right after the first scan we suggest clusters (genres, collections). The reader shapes them in about a minute (keep, rename, merge, add); they arrive filled in, so one tap accepts them, and the Reader Identity follows straight after. Shaping is how readers see themselves. We never ask for admin work such as typing titles or keeping records.
 
 ### Non-goals (explicitly out)
 Physical shelf-location management, loaning/lending tracking, premium/monetization, hosting or distributing copyrighted files, B2B.
