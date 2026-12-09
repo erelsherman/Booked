@@ -33,3 +33,5 @@
 ## Keeping it in sync
 
 When we decide something, it goes in all of these: the design canvas, the docs above, the live and demo pages, and the product plan doc.
+
+- [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md): agent-friendly design system for the new look (tokens in design-tokens.json). Brand name is a placeholder.

@@ -1,0 +1,376 @@
+{
+ "name": "New look",
+ "version": 1,
+ "color": {
+  "themes": [
+   {
+    "id": "light",
+    "name": "Light"
+   },
+   {
+    "id": "dark",
+    "name": "Dark (not yet reviewed)"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "ground",
+    "value": {
+     "light": "#FFFFFF",
+     "dark": "#0E0F12"
+    },
+    "usage": "Page background. Everything sits on it; no cream, no tinted grounds."
+   },
+   {
+    "name": "ink",
+    "value": {
+     "light": "#16181D",
+     "dark": "#F2F3F5"
+    },
+    "usage": "Primary text and icons on ground, fill and group."
+   },
+   {
+    "name": "ink-muted",
+    "value": {
+     "light": "#6B7080",
+     "dark": "#9AA0AE"
+    },
+    "usage": "Secondary text: authors, counts, helper lines. On ground and group only."
+   },
+   {
+    "name": "ink-faint",
+    "value": {
+     "light": "#8A8F99",
+     "dark": "#7C8290"
+    },
+    "usage": "Inactive tab labels and placeholders. Never for body text."
+   },
+   {
+    "name": "action",
+    "value": {
+     "light": "#2F48D4",
+     "dark": "#6F86FF"
+    },
+    "usage": "The ONLY action colour: filled primary button, links, active tab, selected segment and chip, checkmarks, progress. One filled action per screen."
+   },
+   {
+    "name": "on-action",
+    "value": {
+     "light": "#FFFFFF",
+     "dark": "#0E0F12"
+    },
+    "usage": "Text and icons on an action fill."
+   },
+   {
+    "name": "action-tint",
+    "value": {
+     "light": "#E8EDFB",
+     "dark": "#1E2552"
+    },
+    "usage": "Secondary button fill and the active-tab pill; text on it is action."
+   },
+   {
+    "name": "identity",
+    "value": {
+     "light": "#D3E2F2",
+     "dark": "#1C2A3A"
+    },
+    "usage": "Reader Identity ground only (cards, story, share card). Never a generic card colour."
+   },
+   {
+    "name": "identity-ink",
+    "value": {
+     "light": "#12304F",
+     "dark": "#D3E2F2"
+    },
+    "usage": "Text on identity."
+   },
+   {
+    "name": "identity-muted",
+    "value": {
+     "light": "#3B5A80",
+     "dark": "#9DB4CE"
+    },
+    "usage": "Labels and counts on identity."
+   },
+   {
+    "name": "glow-warm",
+    "value": {
+     "light": "rgba(255,214,90,0.55)",
+     "dark": "rgba(255,214,90,0.25)"
+    },
+    "usage": "Reader Identity glow, top right. Ideally sampled from the reader's own covers."
+   },
+   {
+    "name": "glow-rose",
+    "value": {
+     "light": "rgba(236,92,150,0.30)",
+     "dark": "rgba(236,92,150,0.18)"
+    },
+    "usage": "Reader Identity glow, bottom. Ideally sampled from the reader's own covers."
+   },
+   {
+    "name": "fill",
+    "value": {
+     "light": "#F1F2F5",
+     "dark": "#1C1E24"
+    },
+    "usage": "Search fields, unselected segments and chips, neutral buttons, skeleton shapes."
+   },
+   {
+    "name": "group",
+    "value": {
+     "light": "#F6F7FA",
+     "dark": "#16181D"
+    },
+    "usage": "Grouped rows (settings-style lists) and the few cards that need a surface."
+   },
+   {
+    "name": "hairline",
+    "value": {
+     "light": "#ECECEF",
+     "dark": "#2A2D35"
+    },
+    "usage": "1px separators between sections and rows. Use instead of cards and shadows."
+   },
+   {
+    "name": "glass",
+    "value": {
+     "light": "rgba(255,255,255,0.72)",
+     "dark": "rgba(22,24,29,0.72)"
+    },
+    "usage": "Floating tab bar background, with a 20px backdrop blur."
+   },
+   {
+    "name": "success",
+    "value": {
+     "light": "#1E7B45",
+     "dark": "#5CC98A"
+    },
+    "usage": "Confirmations only: shelves mapped, high-confidence match."
+   },
+   {
+    "name": "danger",
+    "value": {
+     "light": "#B3261E",
+     "dark": "#FF8A80"
+    },
+    "usage": "Errors and the 'don't' example only."
+   },
+   {
+    "name": "scrim",
+    "value": {
+     "light": "rgba(14,15,18,0.40)",
+     "dark": "rgba(0,0,0,0.60)"
+    },
+    "usage": "Behind sheets."
+   }
+  ]
+ },
+ "type": {
+  "fonts": [],
+  "families": {
+   "sans": "-apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "serif": "Literata, Georgia, serif"
+  },
+  "groups": [
+   {
+    "name": "Interface (system font)",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "large-title",
+      "fontSize": "32px",
+      "lineHeight": "38px",
+      "fontWeight": 700
+     },
+     {
+      "name": "onboarding-title",
+      "fontSize": "30px",
+      "lineHeight": "34px",
+      "fontWeight": 700
+     },
+     {
+      "name": "section",
+      "fontSize": "20px",
+      "lineHeight": "26px",
+      "fontWeight": 700
+     },
+     {
+      "name": "nav-title",
+      "fontSize": "17px",
+      "lineHeight": "22px",
+      "fontWeight": 600
+     },
+     {
+      "name": "body",
+      "fontSize": "16px",
+      "lineHeight": "23px",
+      "fontWeight": 400
+     },
+     {
+      "name": "body-strong",
+      "fontSize": "16px",
+      "lineHeight": "22px",
+      "fontWeight": 600
+     },
+     {
+      "name": "button",
+      "fontSize": "15px",
+      "lineHeight": "20px",
+      "fontWeight": 600
+     },
+     {
+      "name": "subhead",
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": 400
+     },
+     {
+      "name": "label",
+      "fontSize": "13px",
+      "lineHeight": "18px",
+      "fontWeight": 600
+     },
+     {
+      "name": "tab",
+      "fontSize": "10px",
+      "lineHeight": "12px",
+      "fontWeight": 500
+     }
+    ]
+   },
+   {
+    "name": "Books and identity (Literata)",
+    "family": "serif",
+    "styles": [
+     {
+      "name": "identity-name",
+      "fontSize": "28px",
+      "lineHeight": "31px",
+      "fontWeight": 500
+     },
+     {
+      "name": "book-title-lg",
+      "fontSize": "26px",
+      "lineHeight": "31px",
+      "fontWeight": 500
+     },
+     {
+      "name": "book-title",
+      "fontSize": "20px",
+      "lineHeight": "24px",
+      "fontWeight": 500
+     },
+     {
+      "name": "identity-statement",
+      "fontSize": "17px",
+      "lineHeight": "24px",
+      "fontWeight": 500
+     },
+     {
+      "name": "book-title-sm",
+      "fontSize": "14px",
+      "lineHeight": "18px",
+      "fontWeight": 500
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "tokens": [
+   {
+    "name": "space-1",
+    "value": "4px",
+    "usage": "Icon to label, title to subtitle."
+   },
+   {
+    "name": "space-2",
+    "value": "8px",
+    "usage": "Between chips; inside small controls."
+   },
+   {
+    "name": "space-3",
+    "value": "12px",
+    "usage": "Between a cover and its text; row padding."
+   },
+   {
+    "name": "space-4",
+    "value": "16px",
+    "usage": "Card and sheet padding; between related blocks."
+   },
+   {
+    "name": "space-5",
+    "value": "20px",
+    "usage": "Screen side margin. Always 20px."
+   },
+   {
+    "name": "space-6",
+    "value": "24px",
+    "usage": "Onboarding side margin; between sections with a hairline between."
+   },
+   {
+    "name": "tabbar-clearance",
+    "value": "110px",
+    "usage": "Bottom padding of scrolling content so nothing sits under the floating tab bar."
+   }
+  ]
+ },
+ "radius": {
+  "tokens": [
+   {
+    "name": "radius-cover",
+    "value": "3px",
+    "usage": "Book covers only, with a 0.5px inner line."
+   },
+   {
+    "name": "radius-sm",
+    "value": "8px",
+    "usage": "Chips, segments inside a segmented control."
+   },
+   {
+    "name": "radius-md",
+    "value": "10px",
+    "usage": "Segmented control track, search field."
+   },
+   {
+    "name": "radius-lg",
+    "value": "12px",
+    "usage": "Buttons and text fields."
+   },
+   {
+    "name": "radius-xl",
+    "value": "16px",
+    "usage": "Reader Identity card, grouped rows, sheets' top corners."
+   },
+   {
+    "name": "radius-full",
+    "value": "999px",
+    "usage": "Avatars, the scan button, the tab bar capsule, the active-tab pill."
+   }
+  ]
+ },
+ "shadow": {
+  "tokens": [
+   {
+    "name": "shadow-glass",
+    "value": "0 8px 28px rgba(22,24,29,0.12)",
+    "usage": "Floating tab bar only."
+   },
+   {
+    "name": "shadow-action",
+    "value": "0 6px 20px rgba(47,72,212,0.35)",
+    "usage": "The round scan button only."
+   },
+   {
+    "name": "shadow-cover",
+    "value": "0 4px 12px rgba(18,48,79,0.25)",
+    "usage": "Covers fanned on the Reader Identity card only."
+   }
+  ]
+ },
+ "meta": {
+  "source": "Hand-built from the 'Today and new look' design canvas, 9 Dec 2026"
+ }
+}
