@@ -5,7 +5,7 @@ The design system for the social reading app that builds on Velato (the live app
 ## 0. Rules an agent must not break
 
 1. **Brand name is a placeholder.** The app is being renamed (neither Velato nor Booked stays). Write `[Name]` wherever the brand appears, and keep it in one constant (`BRAND = "[Name]"`) so it can be swapped in one place. No logo exists yet: the wordmark is the name set in the system font, 20px, weight 700. Don't draw a mark.
-2. **Blue is the only action colour.** `action` (#2F48D4) marks everything you can act on or that is selected. Orange, violet and green are never actions. One filled `action` button per screen; every other action is a secondary button, a text link or an icon.
+2. **Blue is the only action colour.** `action` (#1D5BD8) marks everything you can act on or that is selected. Orange, violet and green are never actions. One filled `action` button per screen; every other action is a secondary button, a text link or an icon.
 3. **Light blue means Reader Identity, nothing else.** `identity` (#D3E2F2) is only for the Reader Identity card, its story slides and its share card.
 4. **White ground, hairlines, no stacked cards.** Sections sit on `ground` and are split by a 1px `hairline`. Don't wrap every section in a card. Use `group` (grey rounded list) only for settings-style rows.
 5. **Two fonts, two jobs.** The phone's system font (SF Pro on iPhone) for everything you tap or scan. Literata, a reading serif, only for book titles, the Reader Identity name and statement, and story headlines. Never Literata for buttons, labels or screen titles.
@@ -38,8 +38,8 @@ Tokens are in `tokens.json`. Every colour you use must be one of them.
 | `ink` | #16181D | Titles, body, icons |
 | `ink-muted` | #6B7080 | Authors, counts, helper lines |
 | `ink-faint` | #8A8F99 | Inactive tabs, placeholders |
-| `action` | #2F48D4 | Primary button, links, active tab, selected segment and chip, checkmarks, progress |
-| `action-tint` | #E8EDFB | Secondary button, active-tab pill |
+| `action` | #1D5BD8 | Primary button, links, active tab, selected segment and chip, checkmarks, progress |
+| `action-tint` | #E6EEFC | Secondary button, active-tab pill |
 | `identity` | #D3E2F2 | Reader Identity only |
 | `identity-ink` / `identity-muted` | #12304F / #3B5A80 | Text on identity |
 | `fill` | #F1F2F5 | Search, unselected chips and segments, neutral buttons, skeletons |
@@ -47,7 +47,7 @@ Tokens are in `tokens.json`. Every colour you use must be one of them.
 | `hairline` | #ECECEF | Separators |
 | `success` / `danger` | #1E7B45 / #B3261E | Confirmations and errors only |
 
-The dark theme values are drafted but not yet reviewed. Design in light first.
+The action blue changed on 10 Dec 2026 from #2F48D4 to #1D5BD8: the old blue leaned purple and was hard to tell from Velato's old violet. Dark and tint shades moved with it. The dark theme values are drafted but not yet reviewed. Design in light first.
 
 **The selected state is always blue.** A selected segment is a filled `action` block with white text. A selected chip is filled `action` (filter chips may use `action-tint` with `action` text). The current tab shows its icon and label in `action` on an `action-tint` pill. People see where they are without reading. Velato did this well, so keep it.
 

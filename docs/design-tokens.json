@@ -48,8 +48,8 @@
    {
     "name": "action",
     "value": {
-     "light": "#2F48D4",
-     "dark": "#6F86FF"
+     "light": "#1D5BD8",
+     "dark": "#6E9BFF"
     },
     "usage": "The ONLY action colour: filled primary button, links, active tab, selected segment and chip, checkmarks, progress. One filled action per screen."
    },
@@ -64,8 +64,8 @@
    {
     "name": "action-tint",
     "value": {
-     "light": "#E8EDFB",
-     "dark": "#1E2552"
+     "light": "#E6EEFC",
+     "dark": "#172A52"
     },
     "usage": "Secondary button fill and the active-tab pill; text on it is action."
    },
@@ -360,7 +360,7 @@
    },
    {
     "name": "shadow-action",
-    "value": "0 6px 20px rgba(47,72,212,0.35)",
+    "value": "0 6px 20px rgba(29,91,216,0.35)",
     "usage": "The round scan button only."
    },
    {

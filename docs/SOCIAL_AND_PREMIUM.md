@@ -67,4 +67,4 @@ A wall can be scanned in principle; accuracy depends on spine resolution, not on
 
 ## 5. Colour decision
 
-Update 6 Dec 2026: blue (Velato's, #2F48D4) is now the only **action** colour (CTAs, scan button, active states); orange is retired (see `DESIGN.md` §10). Previously: orange was the action colour and teal the insight colour.
+Update 6 Dec 2026: blue (Velato's, #1D5BD8) is now the only **action** colour (CTAs, scan button, active states); orange is retired (see `DESIGN.md` §10). Previously: orange was the action colour and teal the insight colour.
